@@ -48,5 +48,5 @@ EGFR and HER2 belong to the ErbB family of receptor tyrosine kinases, sharing ov
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<YOUR-USERNAME>/<YOUR-REPO-NAME>.git
-   cd <YOUR-REPO-NAME>
+  git clone https://github.com/JacopoCarosi/Dual-Kinase-Screening.git
+cd Dual-Kinase-Screening
